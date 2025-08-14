@@ -9,7 +9,7 @@ This guide documents the setup of an **TRAEFIK reverse proxy** to route traffic 
 
 **Example use case:**
 - `api-william.esoko.com` → Routes to Push API
-- `web-william.esoko.com` → Routes to Push Web App
+- `web-william.esoko.com` → Routes to Push Web
 
 ---
 
