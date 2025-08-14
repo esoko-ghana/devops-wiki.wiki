@@ -82,11 +82,6 @@ To view logs in real-time:
 docker logs traefik -f
 ```
 
-**Tips:**
-- Ensure DNS records are pointing correctly before starting.
-- Use `docker ps` to verify that all services are running.
-- Check firewall rules to make sure required ports are open.
-
 ---
 
 ## 7. Stopping the Service
