@@ -1,6 +1,6 @@
-# NGINX Reverse Proxy Setup
+# TRAEFIK Reverse Proxy Setup
 
-Welcome to the documentation for setting up an **NGINX Reverse Proxy** with Docker and domain-based routing.
+Welcome to the documentation for setting up an **TRAEFIK Reverse Proxy** with Docker and domain-based routing.
 
 This wiki is split into the following sections:
 
