@@ -1,6 +1,6 @@
 ---
 
-# Apache Guacamole Deployment with Docker Compose
+# Apache Guacamole 
 
 ## Overview
 
