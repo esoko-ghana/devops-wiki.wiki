@@ -179,9 +179,8 @@ Change the default password after first login.
 ## Post-Deployment Steps
 
 * Configure connections (SSH, RDP, VNC) from the web UI.
-* Create users and roles.
-* Secure deployment with **Nginx reverse proxy** and **HTTPS**.
-* Restrict firewall rules (allow only ports `80/443`).
+* Create users,groups and roles.
+* Restrict firewall rules (allow only ports `80/443`) and or put behind Esoko VPN
 
 ---
 
