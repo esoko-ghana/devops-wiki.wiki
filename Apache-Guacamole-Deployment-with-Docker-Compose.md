@@ -4,6 +4,8 @@
 
 ## Overview
 
+Apache Guacamole is a clientless remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH and allows users to access their desktops and servers through a web browser without additional plugins.
+
 This document explains how to deploy **Apache Guacamole** on **Test Server – 10.1.1.221** using **Docker Compose**.
 The stack includes:
 
@@ -16,7 +18,6 @@ The stack includes:
 ## Prerequisites
 
 * Linux server or VM (`10.1.1.221`)
-* `sudo` access
 * **Docker** and **Docker Compose** already installed
 
 ---
