@@ -1,4 +1,4 @@
-# Uptime Kuma 
+# Deploying Uptime Kuma On Dev With Docker Compose 
 
 ## Overview
 
