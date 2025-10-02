@@ -1,12 +1,8 @@
-Here’s a polished version of your documentation tailored for a GitHub Wiki. I’ve kept the technical accuracy intact but improved readability, structure, and formatting to make it wiki-friendly.
-
----
-
 # Uptime Kuma Deployment with Docker Compose
 
 ## Overview
 
-[[Uptime Kuma](https://github.com/louislam/uptime-kuma)](https://github.com/louislam/uptime-kuma) is a self-hosted monitoring tool that allows you to track uptime, response time, and service availability for websites, APIs, servers, and other networked resources.
+Uptime Kuma is a self-hosted monitoring tool that allows you to track uptime, response time, and service availability for websites, APIs, servers, and other networked resources.
 
 This guide demonstrates how to deploy **Uptime Kuma** on **TestServer – 10.1.1.221** using Docker Compose.
 
