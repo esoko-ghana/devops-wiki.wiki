@@ -21,9 +21,7 @@ The directory should be structured as:
 /srv/
 
 └── uptime-kuma/
-
-    ├── data/
-                  
+    ├── data/                  
     └── docker-compose.yml   
 
 ### Docker Compose Configuration
