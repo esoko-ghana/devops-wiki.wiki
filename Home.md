@@ -1,4 +1,4 @@
-# DevOps Documentation
+# Esoko DevOps Documentation
 
 Select a setup guide below:
 
