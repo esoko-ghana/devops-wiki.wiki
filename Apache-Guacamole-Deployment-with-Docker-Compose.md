@@ -87,26 +87,26 @@ services:
 ```
 
 ---
-## Directory Mappings in `/srv/guacamole`
+## Directory Mappings
 
-### 1. `/srv/guacamole/data:/app/data`
+1. `/srv/guacamole/data:/app/data`
 
 * **Host side**: `/srv/guacamole/data` (on server `10.1.1.221`)
 * **Container side**: `/app/data` (inside the `guacamole` container)
 
-  Purpose:
+Purpose:
 
 * Stores Guacamole’s application-specific configuration and runtime data.
 * Ensures settings and uploaded files are not lost if the `guacamole` container is recreated.
 
 ---
 
-### 2. `/srv/guacamole/data/mysql:/var/lib/mysql`
+2. `/srv/guacamole/data/mysql:/var/lib/mysql`
 
 * **Host side**: `/srv/guacamole/data/mysql`
 * **Container side**: `/var/lib/mysql` (inside the `mysql` container)
 
-🔹 Purpose:
+Purpose:
 
 * MySQL stores all database files (users, connections, permissions, history).
 * By mapping to the host, the database **persists** even if the `mysql` container is deleted.
@@ -114,12 +114,12 @@ services:
 
 ---
 
-### 3. `/srv/guacamole:/script`
+3. `/srv/guacamole:/script`
 
 * **Host side**: `/srv/guacamole`
 * **Container side**: `/script` (inside the `mysql` container)
 
-🔹 Purpose:
+Purpose:
 
 * Provides a way to **share initialization scripts** (like `initdb.sql`) with the MySQL container.
 * Useful for running database imports or schema updates from the host into MySQL.
