@@ -29,7 +29,7 @@ Before beginning, ensure:
 
 ### 3. Install the Role-Based Authorization Strategy Plugin
 
-- Go to **Manage Jenkins, Click on Plugins and Choose Available Plugins**.
+- Go to **Manage Jenkins**, Click on **Plugins** and Choose **Available Plugins**.
 
 - Search for **Role-based Authorization Strategy**.
 
