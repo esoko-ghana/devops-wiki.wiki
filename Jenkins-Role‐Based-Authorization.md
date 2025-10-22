@@ -108,7 +108,7 @@ This role allows DevOps engineers to manage CI/CD pipelines end-to-end, includin
 
 Once roles are defined, assign them to users.
 
-- Go to **Manage Jenkins, Click **Manage and Assign Roles** and Choose **Assign Roles**
+- Go to **Manage Jenkins**, Click **Manage and Assign Roles** and Choose **Assign Roles**
 
 - Choose the Global Roles Category 
 
