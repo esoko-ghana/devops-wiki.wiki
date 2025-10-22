@@ -15,42 +15,41 @@ Before beginning, ensure:
 
 - Jenkins is using the Jenkins’ own user database for user management (default setup).
 
-
 ### 2. Enable Local User Management
 
-- Navigate to Manage Jenkins, Click on Configure Global Security.
+- Navigate to **Manage Jenkins**, Click on **Configure Global Security**.
 
-- Under Security Realm, select Jenkins’ own user database.
+- Under **Security Realm**, select **Jenkins’ own user database**.
 
 - Check Allow users to sign up (optional if you want users to self-register).
 
-- Click Save.
+- Click **Save**.
 
-- You can also manually create users via Manage Jenkins, Click Manage Users and Choose Create User.
+- You can also manually create users via **Manage Jenkins**, Click **Manage Users** and Choose **Create User**.
 
 ### 3. Install the Role-Based Authorization Strategy Plugin
 
-- Go to Manage Jenkins, Click on Plugins and Choose Available Plugins.
+- Go to **Manage Jenkins, Click on Plugins and Choose Available Plugins**.
 
 - Search for **Role-based Authorization Strategy**.
 
-- Check the box and click Install without restart.
+- Check the box and click **Install without restart**.
 
 - Restart Jenkins if prompted.
 
 ### 4. Enable Role-Based Authorization
 
-- Go to Manage Jenkins → Click On Global Security.
+- Go to **Manage Jenkins**, Click On **Global Security**.
 
-- Under Authorization, select Role-Based Strategy.
+- Under **Authorization**, select **Role-Based Strategy**.
 
-- Click Save to apply changes.
+- Click **Save** to apply changes.
 
-- Your Jenkins instance now uses role-based authorization.
+- The Jenkins instance now uses role-based authorization.
 
 ### 5. Create and Configure Roles
 
-- Go to Manage Jenkins, Click Manage and Assign Roles and Choose Manage Roles.
+- Go to **Manage Jenkins**, **Click Manage and Assign Roles** and Choose **Manage Roles**.
 
 
 Here, you can define roles under three categories:
@@ -61,7 +60,7 @@ Here, you can define roles under three categories:
 
 - Agent roles — control access to specific build agents (nodes).
 
-In this setup, we are using three global roles — admin, developer, and devops. Each role has a specific set of permissions that determine the level of access a user has within Jenkins.
+In this setup, we are using three global roles — **admin**, **developer**, and **devops**. Each role has a specific set of permissions that determine the level of access a user has within Jenkins.
 
 ### Admin Role
 
@@ -109,23 +108,24 @@ This role allows DevOps engineers to manage CI/CD pipelines end-to-end, includin
 
 Once roles are defined, assign them to users.
 
-- Go to **Manage Jenkins, Click Manage and Assign Roles** and Choose **Assign Roles**
+- Go to **Manage Jenkins, Click **Manage and Assign Roles** and Choose **Assign Roles**
 
 - Choose the Global Roles Category 
 
-- Enter the username exactly as it appears under Manage Users.
+- Enter the username exactly as it appears under **Manage Users**.
 
 - Check the boxes for the role you want to assign to that user.
 
-- Click Save.
+- Click **Save**.
 
 ### 7. Conclusion
 
 With this configuration, Jenkins access is effectively controlled through clearly defined global roles, ensuring that every user operates within the boundaries of their assigned permissions. By establishing roles such as **admin**, **developer**, and **devops**, the system enforces a structured access hierarchy, where administrators have complete control, developers have the freedom to build and monitor jobs, and DevOps engineers can configure and manage pipelines without compromising the overall system integrity.
 
-This role-based structure not only simplifies user management but also significantly enhances **security** and **operational governance** within the CI/CD environment. Each user’s permissions are explicitly tied to their responsibilities, reducing the risk of unauthorized configuration changes, credential misuse, or accidental job deletions. As a result, the Jenkins instance becomes more resilient, easier to audit, and aligned with the **principle of least privilege**, which is a key best practice in secure system administration.
+This role-based structure not only simplifies user management but also significantly enhances security and operational governance within the CI/CD environment. Each user’s permissions are explicitly tied to their responsibilities, reducing the risk of unauthorized configuration changes, credential misuse, or accidental job deletions. As a result, the Jenkins instance becomes more resilient, easier to audit, and aligned with the principle of least privilege, which is a key best practice in secure system administration.
 
 Moreover, by managing all users locally and relying solely on global roles, administrators maintain complete visibility and control over user access without needing external authentication systems. This approach ensures consistency across the Jenkins environment, promotes accountability, and streamlines day-to-day operations for teams working collaboratively on continuous integration and deployment tasks.
 
-In essence, this configuration not only secures your Jenkins instance but also establishes a sustainable framework for **scalable, compliant, and well-governed CI/CD workflows**, enabling teams to focus on delivery while maintaining confidence in the safety and stability of their automation infrastructure.
+In essence, this configuration not only secures the Jenkins instance but also establishes a sustainable framework for scalable, compliant, and well-governed CI/CD workflows, enabling teams to focus on delivery while maintaining confidence in the safety and stability of their automation infrastructure.
+
 <img width="1321" height="534" alt="image" src="https://github.com/user-attachments/assets/ecec975c-5285-4962-ba19-575d3468f2b4" />
