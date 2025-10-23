@@ -110,7 +110,7 @@ Once roles are defined, assign them to users.
 
 - Go to **Manage Jenkins**, Click **Manage and Assign Roles** and Choose **Assign Roles**
 
-- Choose the Global Roles Category 
+- Choose the **Global Roles** Category 
 
 - Enter the username exactly as it appears under **Manage Users**.
 
