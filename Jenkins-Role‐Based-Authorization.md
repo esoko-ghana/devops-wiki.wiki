@@ -120,7 +120,7 @@ Once roles are defined, assign them to users.
 
 ### 7. Conclusion
 
-With this configuration, Jenkins access is effectively controlled through clearly defined global roles, ensuring that every user operates within the boundaries of their assigned permissions. By establishing roles such as **admin**, **developer**, and **devops**, the system enforces a structured access hierarchy, where administrators have complete control, developers have the freedom to build and monitor jobs, and DevOps engineers can configure and manage pipelines without compromising the overall system integrity.
+With this configuration, Jenkins access is effectively controlled through clearly defined global roles, ensuring that every user operates within the boundaries of their assigned permissions. By establishing **admin**, **developer**, and **devops** roles, the system enforces a structured access hierarchy, where administrators have complete control, developers have the freedom to build and monitor jobs, and DevOps engineers can configure and manage pipelines without compromising the overall system integrity.
 
 This role-based structure not only simplifies user management but also significantly enhances security and operational governance within the CI/CD environment. Each user’s permissions are explicitly tied to their responsibilities, reducing the risk of unauthorized configuration changes, credential misuse, or accidental job deletions. As a result, the Jenkins instance becomes more resilient, easier to audit, and aligned with the principle of least privilege, which is a key best practice in secure system administration.
 
