@@ -6,6 +6,6 @@ Select a setup guide below:
 - [NGINX Reverse Proxy](NGINX-Reverse-Proxy)
 - [Uptime Kuma](Uptime-Kuma)
 - [Apache Guacamole](Apache-Guacamole)
-- [Jenkins Role-Based Authorization](Jenkins-Role-Based-Authorization)
+- [Jenkins Role‐Based Authorization](Jenkins-Role‐Based-Authorization)
 
 
