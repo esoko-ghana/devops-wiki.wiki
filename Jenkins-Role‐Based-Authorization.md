@@ -128,6 +128,6 @@ Moreover, by managing all users locally and relying solely on global roles, admi
 
 In essence, this configuration not only secures the Jenkins instance but also establishes a sustainable framework for scalable, compliant, and well-governed CI/CD workflows, enabling teams to focus on delivery while maintaining confidence in the safety and stability of their automation infrastructure.
 
-Below is a Pictorial summary of the various Roles and Permissions given to each user:
+Below is a Pictorial summary of the various Roles and Permissions assigned to each user:
 
 <img width="1321" height="534" alt="image" src="https://github.com/user-attachments/assets/ecec975c-5285-4962-ba19-575d3468f2b4" />
